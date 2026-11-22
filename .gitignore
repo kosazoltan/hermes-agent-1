@@ -122,7 +122,11 @@ docs/superpowers/*
 # Working directory for the Hermes Agent's session state (~/.hermes/ at runtime;
 # also created in-repo when an agent operates in this checkout). Plans, audit
 # logs, and per-session caches are never artifacts of the codebase.
-.hermes/
+.hermes/*
+# záró hurok (2026-11-22): a projekt-tudás, TRAP és repó-skillek VERZIÓKEZELTEK (push → más gépen is elérhetők)
+!.hermes/projekt/
+!.hermes/skills/
+.hermes/projekt/vector/
 
 # Desktop/bootstrap install marker written into the managed checkout root by the
 # bootstrap installer. It is Hermes-managed runtime state, never a code change —
