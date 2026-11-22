@@ -1,0 +1,17 @@
+# hermes-agent-upstream — állandó gépi tények (bestpostplanner .agent/memory/yaml/index.yaml mintája)
+# Csak ellenőrzött, tartós tény kerüljön ide (útvonal, parancs, port, szerződés). Titok TILOS.
+generated_at: "2026-11-22T09:05:23.081Z"
+schema_version: 1
+status: skeleton
+local_path: "D:\\repo\\hermes-agent-upstream"
+secrets_policy: "Never store .env values, tokens, PATs, passwords, or full runtime configuration in memory."
+
+project:
+  name: "hermes-agent-upstream"
+  purpose: ""   # TODO
+
+facts: []
+# - id: FACT-001
+#   fact: "..."
+#   source: "fájl:sor vagy commit"
+#   verified: "ÉÉÉÉ-HH-NN"
